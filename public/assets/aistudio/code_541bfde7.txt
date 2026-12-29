@@ -1,0 +1,16 @@
+XrMultiAgent/
+├── settings.gradle.kts
+├── build.gradle.kts
+├── app/
+│   ├── build.gradle.kts
+│   ├── proguard-rules.pro
+│   └── src/main/
+│       ├── AndroidManifest.xml
+│       ├── java/com/xrmultiagent/app/
+│       │   ├── MainActivity.kt
+│       │   ├── agents/AgentRegistry.kt
+│       │   └── ui/theme/Theme.kt
+│       └── res/values/
+│           ├── strings.xml
+│           └── themes.xml
+└── .gitignore

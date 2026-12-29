@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">XR Multi-Agent</string>
+    <string name="console_title">XR Multi-Agent Console</string>
+    <string name="console_subtitle">Local Tactical Command</string>
+    <string name="nav_console">Console</string>
+    <string name="nav_queue">Queue</string>
+    <string name="nav_export">Export</string>
+    <string name="action_dispatch">Dispatch Task</string>
+    <string name="action_export_share">Share Report</string>
+    <string name="action_copy_report">Copy Report</string>
+    <string name="action_add_media">Pick Media</string>
+    <string name="action_voice_capture">Capture Voice Intent</string>
+    <string name="mode_active_lead">Active Lead</string>
+    <string name="mode_local_silent">Local / Silent</string>
+</resources>

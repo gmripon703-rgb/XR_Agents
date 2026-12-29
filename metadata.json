@@ -1,0 +1,6 @@
+{
+  "name": "XR Multi-Agent",
+  "description": "Dark tactical command console coordinating Admin, SEO Search, POS, Multimedia, and Vio agents with local Room persistence, Photo Picker media queues, voice intent triggers, and Share Sheet exports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
